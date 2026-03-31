@@ -1,0 +1,16 @@
+/* Wipes out the default 8px browser margin so your video sits perfectly flush */
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* If you wanted to use custom downloaded fonts instead of standard web fonts, 
+  you would load them here! 
+*/
+@font-face {
+  font-family: 'MyCustomTeluguFont';
+  src: url('/fonts/MyCustomTeluguFont.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+}
