@@ -22,7 +22,7 @@ return (
         top: y,
         fontFamily: font,
         fontSize: `${size}px`,
-        color: "white",
+        color: "black",
         fontWeight: "bold",
         // This centers the word perfectly on your X/Y dot, while keeping the bounce!
         transform: `translate(-50%, -50%) scale(${scale})`, 
